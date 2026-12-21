@@ -1,0 +1,582 @@
+{
+  "description": "Source-to-release notebook cell map (1-indexed). Introductory markdown cells are new documentation. Only project paths differ in copied analytical cells. Revision 07 final plotting cell additionally updates the existing smoking dummy display label to match the approved figure annotation; numerical code is unchanged.",
+  "notebooks": [
+    {
+      "file": "01_Primary_Analysis.ipynb",
+      "source": "01_data_preparation(1).ipynb",
+      "cells": [
+        {
+          "source_cell_1based": 1,
+          "release_cell_1based": 2,
+          "path_replacements": 0,
+          "type": "markdown"
+        },
+        {
+          "source_cell_1based": 2,
+          "release_cell_1based": 3,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 3,
+          "release_cell_1based": 4,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 4,
+          "release_cell_1based": 5,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 5,
+          "release_cell_1based": 6,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 6,
+          "release_cell_1based": 7,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 7,
+          "release_cell_1based": 8,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 8,
+          "release_cell_1based": 9,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 9,
+          "release_cell_1based": 10,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 10,
+          "release_cell_1based": 11,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 11,
+          "release_cell_1based": 12,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 12,
+          "release_cell_1based": 13,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 13,
+          "release_cell_1based": 14,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 14,
+          "release_cell_1based": 15,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 15,
+          "release_cell_1based": 16,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 16,
+          "release_cell_1based": 17,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 17,
+          "release_cell_1based": 18,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 18,
+          "release_cell_1based": 19,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 19,
+          "release_cell_1based": 20,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 20,
+          "release_cell_1based": 21,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 21,
+          "release_cell_1based": 22,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 22,
+          "release_cell_1based": 23,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 23,
+          "release_cell_1based": 24,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 24,
+          "release_cell_1based": 25,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 25,
+          "release_cell_1based": 26,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 26,
+          "release_cell_1based": 27,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 27,
+          "release_cell_1based": 28,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 28,
+          "release_cell_1based": 29,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 29,
+          "release_cell_1based": 30,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 30,
+          "release_cell_1based": 31,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 31,
+          "release_cell_1based": 32,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 32,
+          "release_cell_1based": 33,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 33,
+          "release_cell_1based": 34,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 34,
+          "release_cell_1based": 35,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 38,
+          "release_cell_1based": 36,
+          "path_replacements": 1,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 39,
+          "release_cell_1based": 37,
+          "path_replacements": 1,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 40,
+          "release_cell_1based": 38,
+          "path_replacements": 1,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 41,
+          "release_cell_1based": 39,
+          "path_replacements": 1,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 42,
+          "release_cell_1based": 40,
+          "path_replacements": 1,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 43,
+          "release_cell_1based": 41,
+          "path_replacements": 1,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 44,
+          "release_cell_1based": 42,
+          "path_replacements": 1,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 45,
+          "release_cell_1based": 43,
+          "path_replacements": 1,
+          "type": "code"
+        }
+      ]
+    },
+    {
+      "file": "02_No_Demographics_Comparison.ipynb",
+      "source": "01_data_preparation(1).ipynb",
+      "cells": [
+        {
+          "source_cell_1based": 56,
+          "release_cell_1based": 2,
+          "path_replacements": 1,
+          "type": "code"
+        }
+      ]
+    },
+    {
+      "file": "A02_Gain_Rank_Presentation.ipynb",
+      "source": "01_data_preparation(1).ipynb",
+      "cells": [
+        {
+          "source_cell_1based": 53,
+          "release_cell_1based": 2,
+          "path_replacements": 1,
+          "type": "code"
+        }
+      ]
+    },
+    {
+      "file": "A01_Standalone_SHAP.ipynb",
+      "source": "SHAP_Analysis(1).ipynb",
+      "cells": [
+        {
+          "source_cell_1based": 1,
+          "release_cell_1based": 2,
+          "path_replacements": 1,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 2,
+          "release_cell_1based": 3,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 3,
+          "release_cell_1based": 4,
+          "path_replacements": 0,
+          "type": "code"
+        }
+      ]
+    },
+    {
+      "file": "Revision_01_Selection_Bias.ipynb",
+      "source": "01_Revision_Selection_Bias(2).ipynb",
+      "cells": [
+        {
+          "source_cell_1based": 1,
+          "release_cell_1based": 2,
+          "path_replacements": 0,
+          "type": "markdown"
+        },
+        {
+          "source_cell_1based": 2,
+          "release_cell_1based": 3,
+          "path_replacements": 1,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 3,
+          "release_cell_1based": 4,
+          "path_replacements": 0,
+          "type": "markdown"
+        },
+        {
+          "source_cell_1based": 4,
+          "release_cell_1based": 5,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 5,
+          "release_cell_1based": 6,
+          "path_replacements": 0,
+          "type": "markdown"
+        },
+        {
+          "source_cell_1based": 6,
+          "release_cell_1based": 7,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 7,
+          "release_cell_1based": 8,
+          "path_replacements": 0,
+          "type": "markdown"
+        },
+        {
+          "source_cell_1based": 8,
+          "release_cell_1based": 9,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 9,
+          "release_cell_1based": 10,
+          "path_replacements": 0,
+          "type": "markdown"
+        },
+        {
+          "source_cell_1based": 10,
+          "release_cell_1based": 11,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 11,
+          "release_cell_1based": 12,
+          "path_replacements": 0,
+          "type": "markdown"
+        },
+        {
+          "source_cell_1based": 12,
+          "release_cell_1based": 13,
+          "path_replacements": 0,
+          "type": "code"
+        }
+      ]
+    },
+    {
+      "file": "Revision_02_Performance_CI.ipynb",
+      "source": "02_Revision_Performance_CI.ipynb",
+      "cells": [
+        {
+          "source_cell_1based": 1,
+          "release_cell_1based": 2,
+          "path_replacements": 2,
+          "type": "code"
+        }
+      ]
+    },
+    {
+      "file": "Revision_03_Incremental_Validity.ipynb",
+      "source": "03_Revision_Incremental_Validity.ipynb",
+      "cells": [
+        {
+          "source_cell_1based": 1,
+          "release_cell_1based": 2,
+          "path_replacements": 2,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 2,
+          "release_cell_1based": 3,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 3,
+          "release_cell_1based": 4,
+          "path_replacements": 1,
+          "type": "code"
+        }
+      ]
+    },
+    {
+      "file": "Revision_04_Followup_Sensitivity.ipynb",
+      "source": "04_Revision_Followup_Sensitivity.ipynb",
+      "cells": [
+        {
+          "source_cell_1based": 1,
+          "release_cell_1based": 2,
+          "path_replacements": 1,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 2,
+          "release_cell_1based": 3,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 3,
+          "release_cell_1based": 4,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 4,
+          "release_cell_1based": 5,
+          "path_replacements": 0,
+          "type": "code"
+        }
+      ]
+    },
+    {
+      "file": "Revision_05_SHAP_Stability.ipynb",
+      "source": "05_Revision_SHAP_Stability.ipynb",
+      "cells": [
+        {
+          "source_cell_1based": 1,
+          "release_cell_1based": 2,
+          "path_replacements": 1,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 2,
+          "release_cell_1based": 3,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 3,
+          "release_cell_1based": 4,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 4,
+          "release_cell_1based": 5,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 5,
+          "release_cell_1based": 6,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 6,
+          "release_cell_1based": 7,
+          "path_replacements": 0,
+          "type": "code"
+        }
+      ]
+    },
+    {
+      "file": "Revision_06_Longitudinal_Diagnostics.ipynb",
+      "source": "06_Revision_Longitudinal_Diagnostics.ipynb",
+      "cells": [
+        {
+          "source_cell_1based": 1,
+          "release_cell_1based": 2,
+          "path_replacements": 1,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 2,
+          "release_cell_1based": 3,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 3,
+          "release_cell_1based": 4,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 4,
+          "release_cell_1based": 5,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 5,
+          "release_cell_1based": 6,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 6,
+          "release_cell_1based": 7,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 7,
+          "release_cell_1based": 8,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 8,
+          "release_cell_1based": 9,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 9,
+          "release_cell_1based": 10,
+          "path_replacements": 0,
+          "type": "code"
+        }
+      ]
+    },
+    {
+      "file": "Revision_07_SHAP_Distribution.ipynb",
+      "source": "07_Revision_SHAP_Distribution(1).ipynb",
+      "cells": [
+        {
+          "source_cell_1based": 1,
+          "release_cell_1based": 2,
+          "path_replacements": 1,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 2,
+          "release_cell_1based": 3,
+          "path_replacements": 0,
+          "type": "code"
+        },
+        {
+          "source_cell_1based": 3,
+          "release_cell_1based": 4,
+          "path_replacements": 0,
+          "type": "code",
+          "presentation_only_change": "smoke_3 -> Occasional smoking (0/1)"
+        }
+      ]
+    }
+  ]
+}
